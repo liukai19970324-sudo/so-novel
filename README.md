@@ -41,7 +41,7 @@ EPUB、TXT、PDF 等多种标准电子文档格式。适用于学习采集、格
 
 本仓库新增了安卓客户端（连接 So Novel 的 Web 模式，支持把成书下载到手机）：[android-client/README.md](android-client/README.md)。
 
-APK 去 Releases 下载 `so-novel-android-client-v1.0.0.apk`，或到 Actions 的 `build-android-client` 运行产物中下载。
+APK 下载：[so-novel-android-client-v1.0.0.apk](https://github.com/liukai19970324-sudo/so-novel/releases/download/android-client-v1.0.0/so-novel-android-client-v1.0.0.apk)（[Release 页面](https://github.com/liukai19970324-sudo/so-novel/releases/tag/android-client-v1.0.0)）。
 
 ## 安装
 

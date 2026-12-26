@@ -9,8 +9,8 @@
 
 ## 下载安装
 
-- 打开本仓库的 **Releases**，下载 `so-novel-android-client-v1.0.0.apk`
-- 或到 **Actions → build-android-client** 的 Artifacts 里下载
+- 直接下载：[so-novel-android-client-v1.0.0.apk](https://github.com/liukai19970324-sudo/so-novel/releases/download/android-client-v1.0.0/so-novel-android-client-v1.0.0.apk)
+- 或打开 [Releases](https://github.com/liukai19970324-sudo/so-novel/releases/tag/android-client-v1.0.0)
 - 手机安装 APK（需要允许“安装未知来源应用”）
 
 最低 Android 8.0（API 26）。
@@ -86,19 +86,17 @@ docker run -d --name sonovel -p 7765:7765 \
 
 项目是纯 Android Java（无 AndroidX）。
 
-GitHub Actions 工作流：`.github/workflows/build-android-client.yml`
-
-- push 到 `main` 且改动 `android-client/**` 时自动构建
-- 或手动 **Actions → build-android-client → Run workflow**
-- 产物：Artifacts `so-novel-android-client`，并自动更新 Release `android-client-v1.0.0`
-
-本地构建需要 JDK 17 + Android SDK 34：
+本次 APK 是本地用 JDK 17 + Android SDK 34 + Gradle 8.9 构建的：
 
 ```bash
 cd android-client
 gradle assembleRelease
 # 输出：app/build/outputs/apk/release/app-release.apk
 ```
+
+仓库里附带了一份现成的 GitHub Actions 配置：`android-client/ci/build-android-client.yml`。
+把它复制到 `.github/workflows/build-android-client.yml` 并提交后即可自动构建 APK、
+创建 `android-client-v1.0.0` Release；这一步需要 GitHub 授权带 `workflow` 权限。
 
 ## 目录结构
 
